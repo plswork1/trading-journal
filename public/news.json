@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T05:02:03.236Z",
+  "generatedAt": "2026-11-30T17:44:30.056Z",
   "events": [
     {
       "currency": "NZD",
@@ -3327,7 +3327,7 @@
     },
     {
       "currency": "GBP",
-      "time": "2026-11-30T09:30:00.000Z",
+      "time": "2026-11-30T09:32:00.000Z",
       "name": "Net Lending to Individuals m/m",
       "impact": "Low",
       "forecast": "5.6B",
@@ -3414,7 +3414,7 @@
       "time": "2026-11-30T23:50:00.000Z",
       "name": "Capital Spending q/y",
       "impact": "Low",
-      "forecast": "4.3%",
+      "forecast": "4.2%",
       "previous": "1.6%",
       "actual": "",
       "sources": [
@@ -3426,7 +3426,7 @@
       "time": "2026-12-01T00:01:00.000Z",
       "name": "BRC Shop Price Index y/y",
       "impact": "Low",
-      "forecast": "2.4%",
+      "forecast": "2.3%",
       "previous": "2.1%",
       "actual": "",
       "sources": [
@@ -3438,7 +3438,7 @@
       "time": "2026-12-01T00:30:00.000Z",
       "name": "Building Approvals m/m",
       "impact": "Low",
-      "forecast": "-3.7%",
+      "forecast": "-3.8%",
       "previous": "5.1%",
       "actual": "",
       "sources": [
@@ -3450,7 +3450,7 @@
       "time": "2026-12-01T00:30:00.000Z",
       "name": "Current Account",
       "impact": "Low",
-      "forecast": "-25.2B",
+      "forecast": "-25.5B",
       "previous": "-27.2B",
       "actual": "",
       "sources": [
@@ -3474,7 +3474,7 @@
       "time": "2026-12-01T01:45:00.000Z",
       "name": "RatingDog Manufacturing PMI",
       "impact": "Low",
-      "forecast": "51.5",
+      "forecast": "51.4",
       "previous": "52.0",
       "actual": "",
       "sources": [
@@ -4226,6 +4226,18 @@
       ]
     },
     {
+      "currency": "EUR",
+      "time": "2026-12-04T14:30:00.000Z",
+      "name": "German Buba President Nagel Speaks",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
       "currency": "CAD",
       "time": "2026-12-04T15:00:00.000Z",
       "name": "Ivey PMI",
@@ -4244,18 +4256,6 @@
       "impact": "Medium",
       "forecast": "53.1",
       "previous": "51.0",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "EUR",
-      "time": "2026-12-04T15:30:00.000Z",
-      "name": "German Buba President Nagel Speaks",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "",
       "actual": "",
       "sources": [
         "forexfactory"
