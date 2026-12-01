@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T17:44:30.056Z",
+  "generatedAt": "2026-12-01T08:04:40.056Z",
   "events": [
     {
       "currency": "NZD",
@@ -3146,6 +3146,18 @@
       ]
     },
     {
+      "currency": "EUR",
+      "time": "2026-11-29T11:15:00.000Z",
+      "name": "Spanish Parliamentary Election",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
       "currency": "JPY",
       "time": "2026-11-29T23:50:00.000Z",
       "name": "Prelim Industrial Production m/m",
@@ -3510,7 +3522,7 @@
       "time": "2026-12-01T07:30:00.000Z",
       "name": "Retail Sales y/y",
       "impact": "Low",
-      "forecast": "1.3%",
+      "forecast": "1.8%",
       "previous": "1.6%",
       "actual": "",
       "sources": [
@@ -3546,7 +3558,7 @@
       "time": "2026-12-01T08:30:00.000Z",
       "name": "Manufacturing PMI",
       "impact": "Low",
-      "forecast": "56.4",
+      "forecast": "56.2",
       "previous": "56.7",
       "actual": "",
       "sources": [
@@ -3558,7 +3570,7 @@
       "time": "2026-12-01T08:45:00.000Z",
       "name": "Italian Manufacturing PMI",
       "impact": "Low",
-      "forecast": "49.9",
+      "forecast": "50.0",
       "previous": "49.4",
       "actual": "",
       "sources": [
@@ -3654,7 +3666,7 @@
       "time": "2026-12-01T15:00:00.000Z",
       "name": "ISM Manufacturing PMI",
       "impact": "Medium",
-      "forecast": "55.2",
+      "forecast": "55.0",
       "previous": "55.5",
       "actual": "",
       "sources": [
@@ -3666,7 +3678,7 @@
       "time": "2026-12-01T15:00:00.000Z",
       "name": "JOLTS Job Openings",
       "impact": "Medium",
-      "forecast": "7.49M",
+      "forecast": "7.44M",
       "previous": "7.52M",
       "actual": "",
       "sources": [
@@ -3678,7 +3690,7 @@
       "time": "2026-12-01T15:00:00.000Z",
       "name": "Construction Spending m/m",
       "impact": "Low",
-      "forecast": "0.8%",
+      "forecast": "0.7%",
       "previous": "-1.9%",
       "actual": "",
       "sources": [
@@ -3714,7 +3726,7 @@
       "time": "2026-12-01T15:15:00.000Z",
       "name": "Omdia Total Vehicle Sales",
       "impact": "Low",
-      "forecast": "15.7M",
+      "forecast": "15.8M",
       "previous": "15.5M",
       "actual": "",
       "sources": [
@@ -3762,7 +3774,7 @@
       "time": "2026-12-01T21:45:00.000Z",
       "name": "Overseas Trade Index q/q",
       "impact": "Low",
-      "forecast": "3.5%",
+      "forecast": "3.1%",
       "previous": "-9.0%",
       "actual": "",
       "sources": [
@@ -3798,7 +3810,7 @@
       "time": "2026-12-02T05:00:00.000Z",
       "name": "Consumer Confidence",
       "impact": "Low",
-      "forecast": "34.7",
+      "forecast": "34.6",
       "previous": "35.0",
       "actual": "",
       "sources": [
@@ -3810,7 +3822,7 @@
       "time": "2026-12-02T07:30:00.000Z",
       "name": "CPI m/m",
       "impact": "High",
-      "forecast": "-0.3%",
+      "forecast": "-0.2%",
       "previous": "0.2%",
       "actual": "",
       "sources": [
@@ -3834,7 +3846,7 @@
       "time": "2026-12-02T08:00:00.000Z",
       "name": "Spanish Unemployment Change",
       "impact": "Low",
-      "forecast": "-4.8K",
+      "forecast": "14.2K",
       "previous": "43.1K",
       "actual": "",
       "sources": [
@@ -3930,7 +3942,7 @@
       "time": "2026-12-03T00:30:00.000Z",
       "name": "Goods Trade Balance",
       "impact": "Low",
-      "forecast": "1.52B",
+      "forecast": "1.55B",
       "previous": "2.83B",
       "actual": "",
       "sources": [
@@ -3942,7 +3954,7 @@
       "time": "2026-12-03T01:45:00.000Z",
       "name": "RatingDog Services PMI",
       "impact": "Low",
-      "forecast": "50.5",
+      "forecast": "50.7",
       "previous": "50.8",
       "actual": "",
       "sources": [
@@ -3966,7 +3978,7 @@
       "time": "2026-12-03T08:15:00.000Z",
       "name": "Spanish Services PMI",
       "impact": "Low",
-      "forecast": "56.0",
+      "forecast": "56.1",
       "previous": "57.2",
       "actual": "",
       "sources": [
@@ -3978,7 +3990,7 @@
       "time": "2026-12-03T08:45:00.000Z",
       "name": "Italian Services PMI",
       "impact": "Low",
-      "forecast": "51.6",
+      "forecast": "51.8",
       "previous": "52.0",
       "actual": "",
       "sources": [
@@ -4026,7 +4038,7 @@
       "time": "2026-12-03T10:00:00.000Z",
       "name": "PPI m/m",
       "impact": "Low",
-      "forecast": "1.4%",
+      "forecast": "1.5%",
       "previous": "2.5%",
       "actual": "",
       "sources": [
@@ -4062,7 +4074,7 @@
       "time": "2026-12-03T13:30:00.000Z",
       "name": "Labor Productivity q/q",
       "impact": "Low",
-      "forecast": "1.1%",
+      "forecast": "-0.3%",
       "previous": "1.0%",
       "actual": "",
       "sources": [
@@ -4074,7 +4086,7 @@
       "time": "2026-12-03T13:30:00.000Z",
       "name": "Unemployment Claims",
       "impact": "Low",
-      "forecast": "188K",
+      "forecast": "190K",
       "previous": "189K",
       "actual": "",
       "sources": [
@@ -4086,7 +4098,7 @@
       "time": "2026-12-03T14:45:00.000Z",
       "name": "Final Services PMI",
       "impact": "Low",
-      "forecast": "54.7",
+      "forecast": "54.8",
       "previous": "54.7",
       "actual": "",
       "sources": [
@@ -4134,7 +4146,7 @@
       "time": "2026-12-04T07:45:00.000Z",
       "name": "French Industrial Production m/m",
       "impact": "Low",
-      "forecast": "0.3%",
+      "forecast": "0.2%",
       "previous": "-0.5%",
       "actual": "",
       "sources": [
@@ -4146,7 +4158,7 @@
       "time": "2026-12-04T09:30:00.000Z",
       "name": "Construction PMI",
       "impact": "Low",
-      "forecast": "44.3",
+      "forecast": "44.2",
       "previous": "43.6",
       "actual": "",
       "sources": [
@@ -4170,7 +4182,7 @@
       "time": "2026-12-04T13:30:00.000Z",
       "name": "Employment Change",
       "impact": "High",
-      "forecast": "20.3K",
+      "forecast": "19.2K",
       "previous": "-4.7K",
       "actual": "",
       "sources": [
@@ -4206,7 +4218,7 @@
       "time": "2026-12-04T13:30:00.000Z",
       "name": "Non-Farm Employment Change",
       "impact": "High",
-      "forecast": "92K",
+      "forecast": "94K",
       "previous": "165K",
       "actual": "",
       "sources": [
@@ -4254,7 +4266,7 @@
       "time": "2026-12-04T15:00:00.000Z",
       "name": "Prelim UoM Consumer Sentiment",
       "impact": "Medium",
-      "forecast": "53.1",
+      "forecast": "53.4",
       "previous": "51.0",
       "actual": "",
       "sources": [
