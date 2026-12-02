@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T08:04:40.056Z",
+  "generatedAt": "2026-12-02T06:18:11.127Z",
   "events": [
     {
       "currency": "NZD",
@@ -3638,6 +3638,18 @@
       ]
     },
     {
+      "currency": "NZD",
+      "time": "2026-12-01T14:13:00.000Z",
+      "name": "GDT Price Index",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "0.0%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
       "currency": "CAD",
       "time": "2026-12-01T14:30:00.000Z",
       "name": "Manufacturing PMI",
@@ -3711,7 +3723,7 @@
     },
     {
       "currency": "USD",
-      "time": "2026-12-01T15:10:00.000Z",
+      "time": "2026-12-01T15:02:00.000Z",
       "name": "RCM/TIPP Economic Optimism",
       "impact": "Low",
       "forecast": "49.3",
@@ -3728,18 +3740,6 @@
       "impact": "Low",
       "forecast": "15.8M",
       "previous": "15.5M",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "NZD",
-      "time": "2026-12-01T15:50:00.000Z",
-      "name": "GDT Price Index",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "0.0%",
       "actual": "",
       "sources": [
         "forexfactory"
@@ -3918,7 +3918,7 @@
       "time": "2026-12-02T15:30:00.000Z",
       "name": "Crude Oil Inventories",
       "impact": "Low",
-      "forecast": "",
+      "forecast": "1.0M",
       "previous": "1.1M",
       "actual": "",
       "sources": [
@@ -4086,7 +4086,7 @@
       "time": "2026-12-03T13:30:00.000Z",
       "name": "Unemployment Claims",
       "impact": "Low",
-      "forecast": "190K",
+      "forecast": "192K",
       "previous": "189K",
       "actual": "",
       "sources": [
@@ -4098,7 +4098,7 @@
       "time": "2026-12-03T14:45:00.000Z",
       "name": "Final Services PMI",
       "impact": "Low",
-      "forecast": "54.8",
+      "forecast": "54.7",
       "previous": "54.7",
       "actual": "",
       "sources": [
@@ -4134,7 +4134,7 @@
       "time": "2026-12-03T15:30:00.000Z",
       "name": "Natural Gas Storage",
       "impact": "Low",
-      "forecast": "",
+      "forecast": "-21B",
       "previous": "-24B",
       "actual": "",
       "sources": [
@@ -4218,7 +4218,7 @@
       "time": "2026-12-04T13:30:00.000Z",
       "name": "Non-Farm Employment Change",
       "impact": "High",
-      "forecast": "94K",
+      "forecast": "92K",
       "previous": "165K",
       "actual": "",
       "sources": [
