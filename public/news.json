@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T06:18:11.127Z",
+  "generatedAt": "2026-12-03T08:26:21.813Z",
   "events": [
     {
       "currency": "NZD",
@@ -4134,7 +4134,7 @@
       "time": "2026-12-03T15:30:00.000Z",
       "name": "Natural Gas Storage",
       "impact": "Low",
-      "forecast": "-21B",
+      "forecast": "-22B",
       "previous": "-24B",
       "actual": "",
       "sources": [
