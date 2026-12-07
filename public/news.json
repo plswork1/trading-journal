@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T19:39:11.072Z",
+  "generatedAt": "2026-12-07T01:35:29.560Z",
   "events": [
     {
       "currency": "NZD",
@@ -3123,7 +3123,7 @@
     },
     {
       "currency": "AUD",
-      "time": "2026-12-07T00:35:00.000Z",
+      "time": "2026-12-07T00:29:00.000Z",
       "name": "ANZ Job Advertisements m/m",
       "impact": "Low",
       "forecast": "",
