@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T01:35:29.560Z",
+  "generatedAt": "2026-12-07T10:43:17.453Z",
   "events": [
     {
       "currency": "NZD",
@@ -3159,7 +3159,7 @@
     },
     {
       "currency": "GBP",
-      "time": "2026-12-07T07:00:00.000Z",
+      "time": "2026-12-07T07:04:00.000Z",
       "name": "Lloyds HPI m/m",
       "impact": "Low",
       "forecast": "0.2%",
