@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T07:19:09.103Z",
+  "generatedAt": "2026-12-09T22:54:44.528Z",
   "events": [
     {
       "currency": "NZD",
@@ -3690,7 +3690,7 @@
       "time": "2026-12-09T15:00:00.000Z",
       "name": "Existing Home Sales",
       "impact": "Low",
-      "forecast": "3.65B",
+      "forecast": "3.65M",
       "previous": "3.75M",
       "actual": "",
       "sources": [
