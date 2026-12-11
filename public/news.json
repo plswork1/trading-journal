@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T10:57:03.447Z",
+  "generatedAt": "2026-12-11T04:03:45.665Z",
   "events": [
     {
       "currency": "NZD",
@@ -3939,11 +3939,23 @@
     },
     {
       "currency": "USD",
-      "time": "2026-12-10T19:00:00.000Z",
+      "time": "2026-12-10T18:58:00.000Z",
       "name": "Federal Budget Balance",
       "impact": "Low",
       "forecast": "-264.7B",
       "previous": "-404.1B",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "AUD",
+      "time": "2026-12-10T21:30:00.000Z",
+      "name": "Mid-Year Economic and Fiscal Outlook",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "",
       "actual": "",
       "sources": [
         "forexfactory"
@@ -3956,18 +3968,6 @@
       "impact": "Low",
       "forecast": "",
       "previous": "54.9",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "AUD",
-      "time": "2026-12-11T00:03:00.000Z",
-      "name": "Mid-Year Economic and Fiscal Outlook",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "",
       "actual": "",
       "sources": [
         "forexfactory"
