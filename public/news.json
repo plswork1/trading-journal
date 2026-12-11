@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T04:03:45.665Z",
+  "generatedAt": "2026-12-11T21:33:23.787Z",
   "events": [
     {
       "currency": "NZD",
@@ -4028,30 +4028,6 @@
       "impact": "Low",
       "forecast": "-0.2%",
       "previous": "1.2%",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "CNY",
-      "time": "2026-12-11T09:03:00.000Z",
-      "name": "M2 Money Supply y/y",
-      "impact": "Low",
-      "forecast": "7.1%",
-      "previous": "7.1%",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "CNY",
-      "time": "2026-12-11T09:03:00.000Z",
-      "name": "New Loans",
-      "impact": "Low",
-      "forecast": "220B",
-      "previous": "-100B",
       "actual": "",
       "sources": [
         "forexfactory"
