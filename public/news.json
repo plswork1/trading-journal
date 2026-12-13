@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T03:30:33.381Z",
+  "generatedAt": "2026-12-13T18:38:02.187Z",
   "events": [
     {
       "currency": "NZD",
@@ -3122,12 +3122,12 @@
       ]
     },
     {
-      "currency": "AUD",
-      "time": "2026-12-07T00:29:00.000Z",
-      "name": "ANZ Job Advertisements m/m",
+      "currency": "NZD",
+      "time": "2026-12-13T21:30:00.000Z",
+      "name": "BusinessNZ Services Index",
       "impact": "Low",
       "forecast": "",
-      "previous": "2.2%",
+      "previous": "51.7",
       "actual": "",
       "sources": [
         "forexfactory"
@@ -3135,23 +3135,11 @@
     },
     {
       "currency": "JPY",
-      "time": "2026-12-07T05:00:00.000Z",
-      "name": "Leading Indicators",
+      "time": "2026-12-13T23:50:00.000Z",
+      "name": "Tankan Manufacturing Index",
       "impact": "Low",
-      "forecast": "117.0%",
-      "previous": "116.4%",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "EUR",
-      "time": "2026-12-07T07:00:00.000Z",
-      "name": "German Factory Orders m/m",
-      "impact": "Low",
-      "forecast": "0.9%",
-      "previous": "4.4%",
+      "forecast": "26",
+      "previous": "24",
       "actual": "",
       "sources": [
         "forexfactory"
@@ -3159,11 +3147,23 @@
     },
     {
       "currency": "GBP",
-      "time": "2026-12-07T07:04:00.000Z",
-      "name": "Lloyds HPI m/m",
+      "time": "2026-12-14T00:01:00.000Z",
+      "name": "Rightmove HPI m/m",
       "impact": "Low",
-      "forecast": "0.2%",
-      "previous": "-0.6%",
+      "forecast": "",
+      "previous": "-1.8%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "JPY",
+      "time": "2026-12-14T04:30:00.000Z",
+      "name": "Revised Industrial Production m/m",
+      "impact": "Low",
+      "forecast": "-1.6%",
+      "previous": "-1.6%",
       "actual": "",
       "sources": [
         "forexfactory"
@@ -3171,191 +3171,11 @@
     },
     {
       "currency": "CHF",
-      "time": "2026-12-07T08:00:00.000Z",
-      "name": "Foreign Currency Reserves",
+      "time": "2026-12-14T08:00:00.000Z",
+      "name": "SECO Consumer Climate",
       "impact": "Low",
-      "forecast": "",
-      "previous": "759B",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "CHF",
-      "time": "2026-12-07T08:00:00.000Z",
-      "name": "Unemployment Rate",
-      "impact": "Low",
-      "forecast": "3.1%",
-      "previous": "3.1%",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "GBP",
-      "time": "2026-12-07T09:15:00.000Z",
-      "name": "BOE Gov Bailey Speaks",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "EUR",
-      "time": "2026-12-07T09:30:00.000Z",
-      "name": "Sentix Investor Confidence",
-      "impact": "Low",
-      "forecast": "1.9",
-      "previous": "2.4",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "EUR",
-      "time": "2026-12-07T10:00:00.000Z",
-      "name": "Final Employment Change q/q",
-      "impact": "Low",
-      "forecast": "0.0%",
-      "previous": "0.0%",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "GBP",
-      "time": "2026-12-07T10:30:00.000Z",
-      "name": "MPC Member Breeden Speaks",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "GBP",
-      "time": "2026-12-07T11:30:00.000Z",
-      "name": "MPC Member Ramsden Speaks",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "EUR",
-      "time": "2026-12-07T13:30:00.000Z",
-      "name": "ECB President-Designate Hernandez de Cos Speaks",
-      "impact": "High",
-      "forecast": "",
-      "previous": "",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "USD",
-      "time": "2026-12-07T20:00:00.000Z",
-      "name": "Consumer Credit m/m",
-      "impact": "Low",
-      "forecast": "12.6B",
-      "previous": "27.8B",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "NZD",
-      "time": "2026-12-07T21:45:00.000Z",
-      "name": "Manufacturing Sales q/q",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "3.1%",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "JPY",
-      "time": "2026-12-07T23:30:00.000Z",
-      "name": "Average Cash Earnings y/y",
-      "impact": "Low",
-      "forecast": "3.8%",
-      "previous": "4.6%",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "JPY",
-      "time": "2026-12-07T23:50:00.000Z",
-      "name": "Bank Lending y/y",
-      "impact": "Low",
-      "forecast": "5.2%",
-      "previous": "5.2%",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "JPY",
-      "time": "2026-12-07T23:50:00.000Z",
-      "name": "Current Account",
-      "impact": "Low",
-      "forecast": "2.32T",
-      "previous": "1.82T",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "JPY",
-      "time": "2026-12-07T23:50:00.000Z",
-      "name": "Final GDP q/q",
-      "impact": "Low",
-      "forecast": "0.0%",
-      "previous": "0.0%",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "GBP",
-      "time": "2026-12-08T00:01:00.000Z",
-      "name": "BRC Retail Sales Monitor y/y",
-      "impact": "Low",
-      "forecast": "1.3%",
-      "previous": "1.1%",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "AUD",
-      "time": "2026-12-08T00:30:00.000Z",
-      "name": "NAB Business Confidence",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "-15",
+      "forecast": "-40",
+      "previous": "-45",
       "actual": "",
       "sources": [
         "forexfactory"
@@ -3363,452 +3183,8 @@
     },
     {
       "currency": "CNY",
-      "time": "2026-12-08T02:30:00.000Z",
-      "name": "Trade Balance",
-      "impact": "Low",
-      "forecast": "810B",
-      "previous": "713B",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "AUD",
-      "time": "2026-12-08T03:30:00.000Z",
-      "name": "Cash Rate",
-      "impact": "High",
-      "forecast": "4.85%",
-      "previous": "4.85%",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "JPY",
-      "time": "2026-12-08T03:35:00.000Z",
-      "name": "30-y Bond Auction",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "3.85|3.4",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "AUD",
-      "time": "2026-12-08T04:30:00.000Z",
-      "name": "RBA Press Conference",
-      "impact": "High",
-      "forecast": "",
-      "previous": "",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "JPY",
-      "time": "2026-12-08T05:00:00.000Z",
-      "name": "Economy Watchers Sentiment",
-      "impact": "Low",
-      "forecast": "45.7",
-      "previous": "46.1",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "EUR",
-      "time": "2026-12-08T07:00:00.000Z",
-      "name": "German Industrial Production m/m",
-      "impact": "Low",
-      "forecast": "-0.1%",
-      "previous": "0.7%",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "EUR",
-      "time": "2026-12-08T07:03:00.000Z",
-      "name": "Italian Bank Holiday",
-      "impact": "Holiday",
-      "forecast": "",
-      "previous": "",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "EUR",
-      "time": "2026-12-08T07:45:00.000Z",
-      "name": "French Trade Balance",
-      "impact": "Low",
-      "forecast": "-6.4B",
-      "previous": "-7.3B",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "GBP",
-      "time": "2026-12-08T10:02:00.000Z",
-      "name": "10-y Bond Auction",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "5.27|3.4",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "USD",
-      "time": "2026-12-08T11:00:00.000Z",
-      "name": "NFIB Small Business Index",
-      "impact": "Low",
-      "forecast": "98.0",
-      "previous": "97.8",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "USD",
-      "time": "2026-12-08T13:14:00.000Z",
-      "name": "ADP Weekly Employment Change",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "21.0K",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "CAD",
-      "time": "2026-12-08T13:30:00.000Z",
-      "name": "Trade Balance",
-      "impact": "Low",
-      "forecast": "4.9B",
-      "previous": "5.4B",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "USD",
-      "time": "2026-12-08T13:30:00.000Z",
-      "name": "Revised Nonfarm Productivity q/q",
-      "impact": "Low",
-      "forecast": "4.5%",
-      "previous": "3.6%",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "USD",
-      "time": "2026-12-08T13:30:00.000Z",
-      "name": "Trade Balance",
-      "impact": "Low",
-      "forecast": "-119.3B",
-      "previous": "-105.0B",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "USD",
-      "time": "2026-12-08T14:30:00.000Z",
-      "name": "Treasury Sec Bessent Speaks",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "USD",
-      "time": "2026-12-08T18:01:00.000Z",
-      "name": "10-y Bond Auction",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "5.02|2.5",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "USD",
-      "time": "2026-12-08T21:30:00.000Z",
-      "name": "API Weekly Statistical Bulletin",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "JPY",
-      "time": "2026-12-08T23:50:00.000Z",
-      "name": "M2 Money Stock y/y",
-      "impact": "Low",
-      "forecast": "1.7%",
-      "previous": "1.7%",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "NZD",
-      "time": "2026-12-09T01:00:00.000Z",
-      "name": "Official Cash Rate",
-      "impact": "High",
-      "forecast": "3.00%",
-      "previous": "2.75%",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "NZD",
-      "time": "2026-12-09T01:00:00.000Z",
-      "name": "RBNZ Monetary Policy Statement",
-      "impact": "High",
-      "forecast": "",
-      "previous": "",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "CNY",
-      "time": "2026-12-09T01:30:00.000Z",
-      "name": "CPI y/y",
-      "impact": "Low",
-      "forecast": "0.6%",
-      "previous": "0.7%",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "NZD",
-      "time": "2026-12-09T02:00:00.000Z",
-      "name": "RBNZ Press Conference",
-      "impact": "High",
-      "forecast": "",
-      "previous": "",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "JPY",
-      "time": "2026-12-09T06:00:00.000Z",
-      "name": "Prelim Machine Tool Orders y/y",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "42.5%",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "EUR",
-      "time": "2026-12-09T07:00:00.000Z",
-      "name": "German Trade Balance",
-      "impact": "Low",
-      "forecast": "16.7B",
-      "previous": "15.6B",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "EUR",
-      "time": "2026-12-09T09:10:00.000Z",
-      "name": "ECB President Lagarde Speaks",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "GBP",
-      "time": "2026-12-09T10:00:00.000Z",
-      "name": "MPC Member Breeden Speaks",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "CAD",
-      "time": "2026-12-09T14:45:00.000Z",
-      "name": "BOC Rate Statement",
-      "impact": "High",
-      "forecast": "2.75%",
-      "previous": "2.50%",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "USD",
-      "time": "2026-12-09T15:00:00.000Z",
-      "name": "Existing Home Sales",
-      "impact": "Low",
-      "forecast": "3.65M",
-      "previous": "3.75M",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "USD",
-      "time": "2026-12-09T15:00:00.000Z",
-      "name": "Final Wholesale Inventories m/m",
-      "impact": "Low",
-      "forecast": "0.8%",
-      "previous": "0.9%",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "CAD",
-      "time": "2026-12-09T15:30:00.000Z",
-      "name": "BOC Press Conference",
-      "impact": "High",
-      "forecast": "",
-      "previous": "",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "USD",
-      "time": "2026-12-09T15:30:00.000Z",
-      "name": "Crude Oil Inventories",
-      "impact": "Low",
-      "forecast": "1.5M",
-      "previous": "3.3M",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "EUR",
-      "time": "2026-12-09T18:00:00.000Z",
-      "name": "German Buba President Nagel Speaks",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "USD",
-      "time": "2026-12-09T19:00:00.000Z",
-      "name": "Federal Funds Rate",
-      "impact": "High",
-      "forecast": "4.25%",
-      "previous": "4.00%",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "USD",
-      "time": "2026-12-09T19:00:00.000Z",
-      "name": "FOMC Economic Projections",
-      "impact": "High",
-      "forecast": "",
-      "previous": "",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "USD",
-      "time": "2026-12-09T19:30:00.000Z",
-      "name": "FOMC Press Conference",
-      "impact": "High",
-      "forecast": "",
-      "previous": "",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "NZD",
-      "time": "2026-12-09T21:45:00.000Z",
-      "name": "Visitor Arrivals m/m",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "2.6%",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "JPY",
-      "time": "2026-12-09T23:50:00.000Z",
-      "name": "BSI Manufacturing Index",
-      "impact": "Low",
-      "forecast": "8.2",
-      "previous": "7.6",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "JPY",
-      "time": "2026-12-09T23:50:00.000Z",
-      "name": "PPI y/y",
+      "time": "2026-12-14T09:03:00.000Z",
+      "name": "M2 Money Supply y/y",
       "impact": "Low",
       "forecast": "7.1%",
       "previous": "7.1%",
@@ -3818,60 +3194,36 @@
       ]
     },
     {
-      "currency": "GBP",
-      "time": "2026-12-10T00:01:00.000Z",
-      "name": "RICS House Price Balance",
+      "currency": "CNY",
+      "time": "2026-12-14T09:03:00.000Z",
+      "name": "New Loans",
       "impact": "Low",
-      "forecast": "-37%",
-      "previous": "-36%",
+      "forecast": "220B",
+      "previous": "-100B",
       "actual": "",
       "sources": [
         "forexfactory"
       ]
     },
     {
-      "currency": "EUR",
-      "time": "2026-12-10T07:00:00.000Z",
-      "name": "German Final CPI m/m",
-      "impact": "Low",
-      "forecast": "-0.5%",
-      "previous": "-0.5%",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "CHF",
-      "time": "2026-12-10T08:30:00.000Z",
-      "name": "SNB Monetary Policy Assessment",
+      "currency": "CAD",
+      "time": "2026-12-14T13:30:00.000Z",
+      "name": "CPI m/m",
       "impact": "High",
-      "forecast": "0.00%",
-      "previous": "0.00%",
+      "forecast": "-0.4%",
+      "previous": "0.2%",
       "actual": "",
       "sources": [
         "forexfactory"
       ]
     },
     {
-      "currency": "CHF",
-      "time": "2026-12-10T09:00:00.000Z",
-      "name": "SNB Press Conference",
+      "currency": "CAD",
+      "time": "2026-12-14T13:30:00.000Z",
+      "name": "Median CPI y/y",
       "impact": "High",
-      "forecast": "",
-      "previous": "",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "EUR",
-      "time": "2026-12-10T10:15:00.000Z",
-      "name": "Eurogroup Meetings",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "",
+      "forecast": "2.1%",
+      "previous": "2.0%",
       "actual": "",
       "sources": [
         "forexfactory"
@@ -3879,8 +3231,272 @@
     },
     {
       "currency": "USD",
-      "time": "2026-12-10T13:30:00.000Z",
-      "name": "Core CPI m/m",
+      "time": "2026-12-14T13:30:00.000Z",
+      "name": "FOMC Member Musalem Speaks",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "GBP",
+      "time": "2026-12-14T14:30:00.000Z",
+      "name": "CB Leading Index m/m",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-0.1%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "All",
+      "time": "2026-12-14T16:15:00.000Z",
+      "name": "G20 Meetings",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "AUD",
+      "time": "2026-12-14T22:30:00.000Z",
+      "name": "RBA Assist Gov Kent Speaks",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "AUD",
+      "time": "2026-12-14T23:30:00.000Z",
+      "name": "Westpac Consumer Sentiment",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-2.7%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "CNY",
+      "time": "2026-12-15T01:30:00.000Z",
+      "name": "New Home Prices m/m",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-0.15%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "CNY",
+      "time": "2026-12-15T02:00:00.000Z",
+      "name": "Fixed Asset Investment ytd/y",
+      "impact": "Low",
+      "forecast": "-8.3%",
+      "previous": "-8.1%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "CNY",
+      "time": "2026-12-15T02:00:00.000Z",
+      "name": "Industrial Production y/y",
+      "impact": "Low",
+      "forecast": "4.9%",
+      "previous": "4.8%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "CNY",
+      "time": "2026-12-15T02:00:00.000Z",
+      "name": "NBS Press Conference",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "CNY",
+      "time": "2026-12-15T02:00:00.000Z",
+      "name": "Unemployment Rate",
+      "impact": "Low",
+      "forecast": "5.1%",
+      "previous": "5.1%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "EUR",
+      "time": "2026-12-15T07:00:00.000Z",
+      "name": "German WPI m/m",
+      "impact": "Low",
+      "forecast": "0.5%",
+      "previous": "0.4%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "GBP",
+      "time": "2026-12-15T07:00:00.000Z",
+      "name": "Unemployment Rate",
+      "impact": "High",
+      "forecast": "4.6%",
+      "previous": "4.6%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "GBP",
+      "time": "2026-12-15T07:00:00.000Z",
+      "name": "Average Earnings Index 3m/y",
+      "impact": "Medium",
+      "forecast": "3.4%",
+      "previous": "3.6%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "GBP",
+      "time": "2026-12-15T07:00:00.000Z",
+      "name": "Claimant Count Change",
+      "impact": "Low",
+      "forecast": "25.3K",
+      "previous": "33.2K",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "GBP",
+      "time": "2026-12-15T07:00:00.000Z",
+      "name": "HMRC Payrolls Change",
+      "impact": "Low",
+      "forecast": "-10K",
+      "previous": "-34K",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "CHF",
+      "time": "2026-12-15T07:30:00.000Z",
+      "name": "PPI m/m",
+      "impact": "Low",
+      "forecast": "0.8%",
+      "previous": "0.9%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "EUR",
+      "time": "2026-12-15T10:00:00.000Z",
+      "name": "Industrial Production m/m",
+      "impact": "Low",
+      "forecast": "-0.3%",
+      "previous": "0.2%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "EUR",
+      "time": "2026-12-15T10:00:00.000Z",
+      "name": "German ZEW Economic Sentiment",
+      "impact": "Low",
+      "forecast": "31.2",
+      "previous": "35.6",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "USD",
+      "time": "2026-12-15T12:00:00.000Z",
+      "name": "FOMC Member Bowman Speaks",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "CAD",
+      "time": "2026-12-15T13:15:00.000Z",
+      "name": "Housing Starts",
+      "impact": "Low",
+      "forecast": "245K",
+      "previous": "245K",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "USD",
+      "time": "2026-12-15T13:15:00.000Z",
+      "name": "ADP Weekly Employment Change",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "9.0K",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "CAD",
+      "time": "2026-12-15T13:30:00.000Z",
+      "name": "Wholesale Sales m/m",
+      "impact": "Low",
+      "forecast": "-1.8%",
+      "previous": "0.7%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "USD",
+      "time": "2026-12-15T13:30:00.000Z",
+      "name": "Core PPI m/m",
       "impact": "High",
       "forecast": "0.2%",
       "previous": "0.3%",
@@ -3891,11 +3507,11 @@
     },
     {
       "currency": "USD",
-      "time": "2026-12-10T13:30:00.000Z",
-      "name": "CPI y/y",
-      "impact": "High",
-      "forecast": "3.7%",
-      "previous": "3.7%",
+      "time": "2026-12-15T13:30:00.000Z",
+      "name": "Empire State Manufacturing Index",
+      "impact": "Low",
+      "forecast": "10.3",
+      "previous": "7.8",
       "actual": "",
       "sources": [
         "forexfactory"
@@ -3903,56 +3519,8 @@
     },
     {
       "currency": "USD",
-      "time": "2026-12-10T13:30:00.000Z",
-      "name": "Unemployment Claims",
-      "impact": "Low",
-      "forecast": "192K",
-      "previous": "181K",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "USD",
-      "time": "2026-12-10T15:30:00.000Z",
-      "name": "Natural Gas Storage",
-      "impact": "Low",
-      "forecast": "-27B",
-      "previous": "-24B",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "USD",
-      "time": "2026-12-10T18:01:00.000Z",
-      "name": "30-y Bond Auction",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "5.44|2.4",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "USD",
-      "time": "2026-12-10T18:58:00.000Z",
-      "name": "Federal Budget Balance",
-      "impact": "Low",
-      "forecast": "-264.7B",
-      "previous": "-404.1B",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "AUD",
-      "time": "2026-12-10T21:30:00.000Z",
-      "name": "Mid-Year Economic and Fiscal Outlook",
+      "time": "2026-12-15T15:00:00.000Z",
+      "name": "FOMC Member Bowman Speaks",
       "impact": "Low",
       "forecast": "",
       "previous": "",
@@ -3963,104 +3531,32 @@
     },
     {
       "currency": "NZD",
-      "time": "2026-12-10T21:30:00.000Z",
-      "name": "BusinessNZ Manufacturing Index",
+      "time": "2026-12-15T15:50:00.000Z",
+      "name": "GDT Price Index",
       "impact": "Low",
       "forecast": "",
-      "previous": "54.9",
+      "previous": "-3.6%",
       "actual": "",
       "sources": [
         "forexfactory"
       ]
     },
     {
-      "currency": "GBP",
-      "time": "2026-12-11T07:00:00.000Z",
-      "name": "GDP m/m",
-      "impact": "High",
-      "forecast": "0.1%",
-      "previous": "0.2%",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "GBP",
-      "time": "2026-12-11T07:00:00.000Z",
-      "name": "Goods Trade Balance",
-      "impact": "Low",
-      "forecast": "-21.0B",
-      "previous": "-22.3B",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "GBP",
-      "time": "2026-12-11T07:00:00.000Z",
-      "name": "Index of Services 3m/3m",
-      "impact": "Low",
-      "forecast": "0.6%",
-      "previous": "0.9%",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "EUR",
-      "time": "2026-12-11T07:45:00.000Z",
-      "name": "French Final CPI m/m",
-      "impact": "Low",
-      "forecast": "-0.7%",
-      "previous": "-0.7%",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "EUR",
-      "time": "2026-12-11T09:00:00.000Z",
-      "name": "Italian Industrial Production m/m",
-      "impact": "Low",
-      "forecast": "-0.2%",
-      "previous": "1.2%",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "GBP",
-      "time": "2026-12-11T09:30:00.000Z",
-      "name": "Consumer Inflation Expectations",
+      "currency": "All",
+      "time": "2026-12-15T16:15:00.000Z",
+      "name": "G20 Meetings",
       "impact": "Low",
       "forecast": "",
-      "previous": "3.2%",
+      "previous": "",
       "actual": "",
       "sources": [
         "forexfactory"
       ]
     },
     {
-      "currency": "EUR",
-      "time": "2026-12-11T10:00:00.000Z",
-      "name": "Italian Quarterly Unemployment Rate",
-      "impact": "Low",
-      "forecast": "5.6%",
-      "previous": "5.6%",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "EUR",
-      "time": "2026-12-11T10:15:00.000Z",
-      "name": "ECOFIN Meetings",
+      "currency": "USD",
+      "time": "2026-12-15T18:15:00.000Z",
+      "name": "FOMC Member Williams Speaks",
       "impact": "Low",
       "forecast": "",
       "previous": "",
@@ -4071,44 +3567,8 @@
     },
     {
       "currency": "CAD",
-      "time": "2026-12-11T13:30:00.000Z",
-      "name": "Building Permits m/m",
-      "impact": "Low",
-      "forecast": "1.3%",
-      "previous": "-4.1%",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "USD",
-      "time": "2026-12-11T14:40:00.000Z",
-      "name": "FOMC Member Barkin Speaks",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "AUD",
-      "time": "2026-12-11T15:30:00.000Z",
-      "name": "CB Leading Index m/m",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "0.0%",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "USD",
-      "time": "2026-12-11T19:00:00.000Z",
-      "name": "FOMC Member Waller Speaks",
+      "time": "2026-12-15T19:20:00.000Z",
+      "name": "BOC Gov Macklem Speaks",
       "impact": "Medium",
       "forecast": "",
       "previous": "",
@@ -4118,12 +3578,828 @@
       ]
     },
     {
+      "currency": "NZD",
+      "time": "2026-12-15T20:00:00.000Z",
+      "name": "Westpac Consumer Sentiment",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "89.5",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
       "currency": "USD",
-      "time": "2026-12-11T19:15:00.000Z",
-      "name": "FOMC Member Cook Speaks",
+      "time": "2026-12-15T21:00:00.000Z",
+      "name": "TIC Long-Term Purchases",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "155.3B",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "USD",
+      "time": "2026-12-15T21:30:00.000Z",
+      "name": "API Weekly Statistical Bulletin",
       "impact": "Low",
       "forecast": "",
       "previous": "",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "NZD",
+      "time": "2026-12-15T21:45:00.000Z",
+      "name": "Current Account",
+      "impact": "Low",
+      "forecast": "-9.30B",
+      "previous": "-1.67B",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "AUD",
+      "time": "2026-12-15T22:00:00.000Z",
+      "name": "Flash Manufacturing PMI",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "48.7",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "AUD",
+      "time": "2026-12-15T23:30:00.000Z",
+      "name": "MI Leading Index m/m",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "0.0%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "JPY",
+      "time": "2026-12-15T23:50:00.000Z",
+      "name": "Core Machinery Orders m/m",
+      "impact": "Low",
+      "forecast": "1.6%",
+      "previous": "-0.3%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "JPY",
+      "time": "2026-12-15T23:50:00.000Z",
+      "name": "Trade Balance",
+      "impact": "Low",
+      "forecast": "-0.81T",
+      "previous": "-0.77T",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "JPY",
+      "time": "2026-12-16T00:30:00.000Z",
+      "name": "Flash Manufacturing PMI",
+      "impact": "Low",
+      "forecast": "53.5",
+      "previous": "53.7",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "JPY",
+      "time": "2026-12-16T04:30:00.000Z",
+      "name": "Tertiary Industry Activity m/m",
+      "impact": "Low",
+      "forecast": "0.7%",
+      "previous": "-0.5%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "GBP",
+      "time": "2026-12-16T07:00:00.000Z",
+      "name": "CPI y/y",
+      "impact": "High",
+      "forecast": "3.7%",
+      "previous": "3.6%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "GBP",
+      "time": "2026-12-16T07:00:00.000Z",
+      "name": "PPI Input m/m",
+      "impact": "Low",
+      "forecast": "-0.5%",
+      "previous": "2.2%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "EUR",
+      "time": "2026-12-16T08:15:00.000Z",
+      "name": "French Flash Manufacturing PMI",
+      "impact": "Medium",
+      "forecast": "48.0",
+      "previous": "47.9",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "EUR",
+      "time": "2026-12-16T08:30:00.000Z",
+      "name": "German Flash Manufacturing PMI",
+      "impact": "Medium",
+      "forecast": "54.8",
+      "previous": "55.0",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "EUR",
+      "time": "2026-12-16T09:00:00.000Z",
+      "name": "Flash Manufacturing PMI",
+      "impact": "Low",
+      "forecast": "52.9",
+      "previous": "52.9",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "GBP",
+      "time": "2026-12-16T09:30:00.000Z",
+      "name": "Flash Manufacturing PMI",
+      "impact": "Medium",
+      "forecast": "52.9",
+      "previous": "52.7",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "GBP",
+      "time": "2026-12-16T09:30:00.000Z",
+      "name": "HPI y/y",
+      "impact": "Low",
+      "forecast": "1.0%",
+      "previous": "1.2%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "EUR",
+      "time": "2026-12-16T10:00:00.000Z",
+      "name": "Italian Trade Balance",
+      "impact": "Low",
+      "forecast": "3.22B",
+      "previous": "2.08B",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "USD",
+      "time": "2026-12-16T13:30:00.000Z",
+      "name": "Core Retail Sales m/m",
+      "impact": "High",
+      "forecast": "-0.1%",
+      "previous": "0.6%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "CHF",
+      "time": "2026-12-16T14:00:00.000Z",
+      "name": "SNB Quarterly Bulletin",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "USD",
+      "time": "2026-12-16T14:00:00.000Z",
+      "name": "FOMC Member Bowman Speaks",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "USD",
+      "time": "2026-12-16T14:15:00.000Z",
+      "name": "Capacity Utilization Rate",
+      "impact": "Low",
+      "forecast": "76.8%",
+      "previous": "76.4%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "USD",
+      "time": "2026-12-16T14:15:00.000Z",
+      "name": "Industrial Production m/m",
+      "impact": "Low",
+      "forecast": "0.1%",
+      "previous": "-0.4%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "USD",
+      "time": "2026-12-16T14:45:00.000Z",
+      "name": "Flash Manufacturing PMI",
+      "impact": "Low",
+      "forecast": "54.0",
+      "previous": "54.5",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "USD",
+      "time": "2026-12-16T15:00:00.000Z",
+      "name": "Business Inventories m/m",
+      "impact": "Low",
+      "forecast": "0.6%",
+      "previous": "0.5%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "USD",
+      "time": "2026-12-16T15:00:00.000Z",
+      "name": "NAHB Housing Market Index",
+      "impact": "Low",
+      "forecast": "25",
+      "previous": "25",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "USD",
+      "time": "2026-12-16T15:30:00.000Z",
+      "name": "Crude Oil Inventories",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "2.4M",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "NZD",
+      "time": "2026-12-16T21:45:00.000Z",
+      "name": "GDP q/q",
+      "impact": "High",
+      "forecast": "0.5%",
+      "previous": "0.2%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "AUD",
+      "time": "2026-12-17T00:00:00.000Z",
+      "name": "MI Inflation Expectations",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "5.3%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "AUD",
+      "time": "2026-12-17T00:30:00.000Z",
+      "name": "Employment Change",
+      "impact": "High",
+      "forecast": "20.5K",
+      "previous": "-43.5K",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "AUD",
+      "time": "2026-12-17T00:30:00.000Z",
+      "name": "Unemployment Rate",
+      "impact": "High",
+      "forecast": "4.9%",
+      "previous": "4.9%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "CHF",
+      "time": "2026-12-17T08:00:00.000Z",
+      "name": "SECO Economic Forecasts",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "EUR",
+      "time": "2026-12-17T09:00:00.000Z",
+      "name": "German ifo Business Climate",
+      "impact": "Low",
+      "forecast": "90.7",
+      "previous": "90.6",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "EUR",
+      "time": "2026-12-17T10:00:00.000Z",
+      "name": "Final Core CPI y/y",
+      "impact": "Low",
+      "forecast": "2.4%",
+      "previous": "2.4%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "EUR",
+      "time": "2026-12-17T11:15:00.000Z",
+      "name": "EU Economic Summit",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "GBP",
+      "time": "2026-12-17T12:00:00.000Z",
+      "name": "Monetary Policy Summary",
+      "impact": "High",
+      "forecast": "",
+      "previous": "",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "GBP",
+      "time": "2026-12-17T12:00:00.000Z",
+      "name": "MPC Official Bank Rate Votes",
+      "impact": "High",
+      "forecast": "6-0-3",
+      "previous": "9-0-0",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "EUR",
+      "time": "2026-12-17T13:15:00.000Z",
+      "name": "Main Refinancing Rate",
+      "impact": "High",
+      "forecast": "2.90%",
+      "previous": "2.65%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "EUR",
+      "time": "2026-12-17T13:15:00.000Z",
+      "name": "Monetary Policy Statement",
+      "impact": "High",
+      "forecast": "",
+      "previous": "",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "CAD",
+      "time": "2026-12-17T13:30:00.000Z",
+      "name": "Foreign Securities Purchases",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "19.46B",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "CAD",
+      "time": "2026-12-17T13:30:00.000Z",
+      "name": "IPPI m/m",
+      "impact": "Low",
+      "forecast": "-0.2%",
+      "previous": "0.3%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "USD",
+      "time": "2026-12-17T13:30:00.000Z",
+      "name": "Philly Fed Manufacturing Index",
+      "impact": "Medium",
+      "forecast": "11.8",
+      "previous": "6.3",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "USD",
+      "time": "2026-12-17T13:30:00.000Z",
+      "name": "Building Permits",
+      "impact": "Low",
+      "forecast": "1.31M",
+      "previous": "1.30M",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "USD",
+      "time": "2026-12-17T13:30:00.000Z",
+      "name": "Housing Starts",
+      "impact": "Low",
+      "forecast": "1.26M",
+      "previous": "1.31M",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "USD",
+      "time": "2026-12-17T13:30:00.000Z",
+      "name": "Import Prices m/m",
+      "impact": "Low",
+      "forecast": "-0.4%",
+      "previous": "1.1%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "USD",
+      "time": "2026-12-17T13:30:00.000Z",
+      "name": "Unemployment Claims",
+      "impact": "Low",
+      "forecast": "195K",
+      "previous": "193K",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "EUR",
+      "time": "2026-12-17T13:45:00.000Z",
+      "name": "ECB Press Conference",
+      "impact": "High",
+      "forecast": "",
+      "previous": "",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "USD",
+      "time": "2026-12-17T15:00:00.000Z",
+      "name": "Pending Home Sales m/m",
+      "impact": "Low",
+      "forecast": "1.0%",
+      "previous": "-4.7%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "USD",
+      "time": "2026-12-17T15:30:00.000Z",
+      "name": "Natural Gas Storage",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-23B",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "GBP",
+      "time": "2026-12-17T19:00:00.000Z",
+      "name": "MPC Member Mann Speaks",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "NZD",
+      "time": "2026-12-17T21:45:00.000Z",
+      "name": "FPI m/m",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-0.4%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "NZD",
+      "time": "2026-12-17T21:45:00.000Z",
+      "name": "Trade Balance",
+      "impact": "Low",
+      "forecast": "-1630M",
+      "previous": "-2772M",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "JPY",
+      "time": "2026-12-17T23:30:00.000Z",
+      "name": "National Core CPI y/y",
+      "impact": "Low",
+      "forecast": "2.6%",
+      "previous": "2.2%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "NZD",
+      "time": "2026-12-18T00:00:00.000Z",
+      "name": "ANZ Business Confidence",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "57.0",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "GBP",
+      "time": "2026-12-18T00:01:00.000Z",
+      "name": "GfK Consumer Confidence",
+      "impact": "Low",
+      "forecast": "-21",
+      "previous": "-22",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "JPY",
+      "time": "2026-12-18T03:30:00.000Z",
+      "name": "BOJ Policy Rate",
+      "impact": "High",
+      "forecast": "<1.50%",
+      "previous": "<1.25%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "JPY",
+      "time": "2026-12-18T03:30:00.000Z",
+      "name": "Monetary Policy Statement",
+      "impact": "High",
+      "forecast": "",
+      "previous": "",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "JPY",
+      "time": "2026-12-18T06:30:00.000Z",
+      "name": "BOJ Press Conference",
+      "impact": "High",
+      "forecast": "",
+      "previous": "",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "EUR",
+      "time": "2026-12-18T07:00:00.000Z",
+      "name": "German GfK Consumer Climate",
+      "impact": "Low",
+      "forecast": "-29.7",
+      "previous": "-30.2",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "EUR",
+      "time": "2026-12-18T07:00:00.000Z",
+      "name": "German PPI m/m",
+      "impact": "Low",
+      "forecast": "-0.1%",
+      "previous": "1.4%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "GBP",
+      "time": "2026-12-18T07:00:00.000Z",
+      "name": "Retail Sales m/m",
+      "impact": "Medium",
+      "forecast": "-0.2%",
+      "previous": "0.7%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "EUR",
+      "time": "2026-12-18T09:00:00.000Z",
+      "name": "Current Account",
+      "impact": "Low",
+      "forecast": "10.2B",
+      "previous": "12.5B",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "GBP",
+      "time": "2026-12-18T11:00:00.000Z",
+      "name": "CBI Industrial Order Expectations",
+      "impact": "Low",
+      "forecast": "-13",
+      "previous": "-12",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "EUR",
+      "time": "2026-12-18T11:15:00.000Z",
+      "name": "EU Economic Summit",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "CAD",
+      "time": "2026-12-18T13:30:00.000Z",
+      "name": "Core Retail Sales m/m",
+      "impact": "Low",
+      "forecast": "-1.1%",
+      "previous": "1.0%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "USD",
+      "time": "2026-12-18T13:30:00.000Z",
+      "name": "Current Account",
+      "impact": "Low",
+      "forecast": "-324B",
+      "previous": "-246B",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "EUR",
+      "time": "2026-12-18T14:00:00.000Z",
+      "name": "Belgian NBB Business Climate",
+      "impact": "Low",
+      "forecast": "-14.1",
+      "previous": "-14.7",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "USD",
+      "time": "2026-12-18T15:00:00.000Z",
+      "name": "Revised UoM Consumer Sentiment",
+      "impact": "Medium",
+      "forecast": "55.8",
+      "previous": "55.7",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "USD",
+      "time": "2026-12-18T15:00:00.000Z",
+      "name": "CB Leading Index m/m",
+      "impact": "Low",
+      "forecast": "-0.1%",
+      "previous": "-0.3%",
       "actual": "",
       "sources": [
         "forexfactory"
