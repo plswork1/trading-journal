@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T05:51:51.183Z",
+  "generatedAt": "2026-12-16T01:43:23.213Z",
   "events": [
     {
       "currency": "NZD",
@@ -3518,24 +3518,24 @@
       ]
     },
     {
-      "currency": "USD",
-      "time": "2026-12-15T15:00:00.000Z",
-      "name": "FOMC Member Bowman Speaks",
+      "currency": "NZD",
+      "time": "2026-12-15T14:13:00.000Z",
+      "name": "GDT Price Index",
       "impact": "Low",
       "forecast": "",
-      "previous": "",
+      "previous": "-3.6%",
       "actual": "",
       "sources": [
         "forexfactory"
       ]
     },
     {
-      "currency": "NZD",
-      "time": "2026-12-15T15:50:00.000Z",
-      "name": "GDT Price Index",
+      "currency": "USD",
+      "time": "2026-12-15T15:00:00.000Z",
+      "name": "FOMC Member Bowman Speaks",
       "impact": "Low",
       "forecast": "",
-      "previous": "-3.6%",
+      "previous": "",
       "actual": "",
       "sources": [
         "forexfactory"
@@ -3638,18 +3638,6 @@
       ]
     },
     {
-      "currency": "AUD",
-      "time": "2026-12-15T23:30:00.000Z",
-      "name": "MI Leading Index m/m",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "0.0%",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
       "currency": "JPY",
       "time": "2026-12-15T23:50:00.000Z",
       "name": "Core Machinery Orders m/m",
@@ -3668,6 +3656,18 @@
       "impact": "Low",
       "forecast": "-0.78T",
       "previous": "-0.77T",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "AUD",
+      "time": "2026-12-16T00:02:00.000Z",
+      "name": "MI Leading Index m/m",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "0.0%",
       "actual": "",
       "sources": [
         "forexfactory"
@@ -3882,7 +3882,7 @@
       "time": "2026-12-16T15:00:00.000Z",
       "name": "NAHB Housing Market Index",
       "impact": "Low",
-      "forecast": "26",
+      "forecast": "25",
       "previous": "25",
       "actual": "",
       "sources": [
@@ -3894,7 +3894,7 @@
       "time": "2026-12-16T15:30:00.000Z",
       "name": "Crude Oil Inventories",
       "impact": "Low",
-      "forecast": "",
+      "forecast": "2.1M",
       "previous": "2.4M",
       "actual": "",
       "sources": [
@@ -4016,6 +4016,18 @@
       "impact": "High",
       "forecast": "5-0-4",
       "previous": "9-0-0",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "GBP",
+      "time": "2026-12-17T12:00:00.000Z",
+      "name": "BOE Inflation Letter",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "",
       "actual": "",
       "sources": [
         "forexfactory"
@@ -4146,7 +4158,7 @@
       "time": "2026-12-17T15:00:00.000Z",
       "name": "Pending Home Sales m/m",
       "impact": "Low",
-      "forecast": "-0.1%",
+      "forecast": "0.2%",
       "previous": "-4.7%",
       "actual": "",
       "sources": [
@@ -4158,7 +4170,7 @@
       "time": "2026-12-17T15:30:00.000Z",
       "name": "Natural Gas Storage",
       "impact": "Low",
-      "forecast": "",
+      "forecast": "-43B",
       "previous": "-23B",
       "actual": "",
       "sources": [
@@ -4362,7 +4374,7 @@
       "time": "2026-12-18T13:30:00.000Z",
       "name": "Current Account",
       "impact": "Low",
-      "forecast": "-327B",
+      "forecast": "-328B",
       "previous": "-246B",
       "actual": "",
       "sources": [
