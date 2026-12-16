@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:58:30.496Z",
+  "generatedAt": "2026-12-16T21:30:26.322Z",
   "events": [
     {
       "currency": "NZD",
@@ -3930,7 +3930,7 @@
       "time": "2026-12-17T00:30:00.000Z",
       "name": "Employment Change",
       "impact": "High",
-      "forecast": "23.0K",
+      "forecast": "21.5K",
       "previous": "-43.5K",
       "actual": "",
       "sources": [
@@ -3966,7 +3966,7 @@
       "time": "2026-12-17T09:00:00.000Z",
       "name": "German ifo Business Climate",
       "impact": "Low",
-      "forecast": "90.7",
+      "forecast": "90.9",
       "previous": "90.6",
       "actual": "",
       "sources": [
