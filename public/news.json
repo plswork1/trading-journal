@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T16:18:16.378Z",
+  "generatedAt": "2026-12-22T21:43:35.365Z",
   "events": [
     {
       "currency": "NZD",
@@ -3338,6 +3338,18 @@
       ]
     },
     {
+      "currency": "EUR",
+      "time": "2026-12-23T07:00:00.000Z",
+      "name": "German Import Prices m/m",
+      "impact": "Low",
+      "forecast": "-0.4%",
+      "previous": "1.8%",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
       "currency": "CNY",
       "time": "2026-12-23T07:02:00.000Z",
       "name": "Foreign Direct Investment ytd/y",
@@ -3402,7 +3414,7 @@
       "time": "2026-12-23T13:30:00.000Z",
       "name": "Durable Goods Orders m/m",
       "impact": "Low",
-      "forecast": "-0.5%",
+      "forecast": "-0.7%",
       "previous": "0.2%",
       "actual": "",
       "sources": [
@@ -3426,7 +3438,7 @@
       "time": "2026-12-23T15:30:00.000Z",
       "name": "Crude Oil Inventories",
       "impact": "Low",
-      "forecast": "",
+      "forecast": "-0.9M",
       "previous": "-2.1M",
       "actual": "",
       "sources": [
@@ -3438,7 +3450,7 @@
       "time": "2026-12-23T17:00:00.000Z",
       "name": "Natural Gas Storage",
       "impact": "Low",
-      "forecast": "",
+      "forecast": "-100B",
       "previous": "-55B",
       "actual": "",
       "sources": [
