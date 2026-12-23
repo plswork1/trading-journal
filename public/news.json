@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T08:00:20.554Z",
+  "generatedAt": "2026-12-23T15:36:24.062Z",
   "events": [
     {
       "currency": "NZD",
@@ -3411,6 +3411,18 @@
     },
     {
       "currency": "USD",
+      "time": "2026-12-23T13:30:00.000Z",
+      "name": "Unemployment Claims",
+      "impact": "Low",
+      "forecast": "190K",
+      "previous": "181K",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "USD",
       "time": "2026-12-23T15:00:00.000Z",
       "name": "New Home Sales",
       "impact": "Low",
@@ -3500,18 +3512,6 @@
       "impact": "Holiday",
       "forecast": "",
       "previous": "",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "USD",
-      "time": "2026-12-24T13:30:00.000Z",
-      "name": "Unemployment Claims",
-      "impact": "Low",
-      "forecast": "190K",
-      "previous": "181K",
       "actual": "",
       "sources": [
         "forexfactory"
