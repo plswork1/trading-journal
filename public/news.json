@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:51:30.354Z",
+  "generatedAt": "2026-12-23T08:00:20.554Z",
   "events": [
     {
       "currency": "NZD",
@@ -3350,18 +3350,6 @@
       ]
     },
     {
-      "currency": "CNY",
-      "time": "2026-12-23T07:02:00.000Z",
-      "name": "Foreign Direct Investment ytd/y",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "-2.4%",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
       "currency": "CHF",
       "time": "2026-12-23T09:00:00.000Z",
       "name": "UBS Economic Expectations",
@@ -3488,6 +3476,18 @@
       "impact": "High",
       "forecast": "",
       "previous": "",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "CNY",
+      "time": "2026-12-24T07:02:00.000Z",
+      "name": "Foreign Direct Investment ytd/y",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-2.4%",
       "actual": "",
       "sources": [
         "forexfactory"
