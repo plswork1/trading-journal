@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T01:09:07.616Z",
+  "generatedAt": "2026-12-24T08:00:20.716Z",
   "events": [
     {
       "currency": "NZD",
@@ -3483,23 +3483,11 @@
     },
     {
       "currency": "JPY",
-      "time": "2026-12-24T01:05:00.000Z",
+      "time": "2026-12-24T03:44:00.000Z",
       "name": "BOJ Gov Ueda Speaks",
       "impact": "High",
       "forecast": "",
       "previous": "",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
-      "currency": "CNY",
-      "time": "2026-12-24T07:02:00.000Z",
-      "name": "Foreign Direct Investment ytd/y",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "-2.4%",
       "actual": "",
       "sources": [
         "forexfactory"
@@ -3596,6 +3584,18 @@
       "impact": "Holiday",
       "forecast": "",
       "previous": "",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "CNY",
+      "time": "2026-12-25T07:02:00.000Z",
+      "name": "Foreign Direct Investment ytd/y",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-2.4%",
       "actual": "",
       "sources": [
         "forexfactory"
