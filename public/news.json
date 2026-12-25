@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T08:34:20.578Z",
+  "generatedAt": "2026-12-25T16:04:26.899Z",
   "events": [
     {
       "currency": "NZD",
@@ -3590,24 +3590,24 @@
       ]
     },
     {
-      "currency": "CNY",
-      "time": "2026-12-25T07:02:00.000Z",
-      "name": "Foreign Direct Investment ytd/y",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "-2.4%",
-      "actual": "",
-      "sources": [
-        "forexfactory"
-      ]
-    },
-    {
       "currency": "GBP",
       "time": "2026-12-25T08:00:00.000Z",
       "name": "Bank Holiday",
       "impact": "Holiday",
       "forecast": "",
       "previous": "",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "CNY",
+      "time": "2026-12-25T09:00:00.000Z",
+      "name": "Foreign Direct Investment ytd/y",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-2.4%",
       "actual": "",
       "sources": [
         "forexfactory"
