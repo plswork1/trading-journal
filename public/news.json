@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T10:13:54.662Z",
+  "generatedAt": "2026-12-29T18:25:11.236Z",
   "events": [
     {
       "currency": "NZD",
@@ -3342,7 +3342,7 @@
       "time": "2026-12-30T15:30:00.000Z",
       "name": "Crude Oil Inventories",
       "impact": "Low",
-      "forecast": "",
+      "forecast": "-0.5M",
       "previous": "0.8M",
       "actual": "",
       "sources": [
