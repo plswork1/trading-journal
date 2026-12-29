@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T19:51:14.665Z",
+  "generatedAt": "2026-12-29T02:41:42.936Z",
   "events": [
     {
       "currency": "NZD",
@@ -3282,7 +3282,7 @@
       "time": "2026-12-30T07:00:00.000Z",
       "name": "Nationwide HPI m/m",
       "impact": "Low",
-      "forecast": "",
+      "forecast": "-0.1%",
       "previous": "-0.2%",
       "actual": "",
       "sources": [
@@ -3330,7 +3330,7 @@
       "time": "2026-12-30T14:45:00.000Z",
       "name": "Chicago PMI",
       "impact": "Low",
-      "forecast": "56.1",
+      "forecast": "56.2",
       "previous": "57.4",
       "actual": "",
       "sources": [
@@ -3378,7 +3378,7 @@
       "time": "2026-12-31T01:30:00.000Z",
       "name": "Manufacturing PMI",
       "impact": "Low",
-      "forecast": "49.3",
+      "forecast": "49.4",
       "previous": "49.4",
       "actual": "",
       "sources": [
@@ -3402,7 +3402,7 @@
       "time": "2026-12-31T13:30:00.000Z",
       "name": "Unemployment Claims",
       "impact": "Low",
-      "forecast": "189K",
+      "forecast": "188K",
       "previous": "181K",
       "actual": "",
       "sources": [
