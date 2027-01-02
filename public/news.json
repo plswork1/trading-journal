@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T00:58:58.048Z",
+  "generatedAt": "2027-01-02T07:32:07.639Z",
   "events": [
     {
       "currency": "NZD",
@@ -3522,6 +3522,18 @@
       "time": "2027-01-01T13:00:00.000Z",
       "name": "Bank Holiday",
       "impact": "Holiday",
+      "forecast": "",
+      "previous": "",
+      "actual": "",
+      "sources": [
+        "forexfactory"
+      ]
+    },
+    {
+      "currency": "USD",
+      "time": "2027-01-02T14:00:00.000Z",
+      "name": "President Trump Speaks",
+      "impact": "Medium",
       "forecast": "",
       "previous": "",
       "actual": "",
